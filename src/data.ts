@@ -1,37 +1,119 @@
+
 export const treatments = [
-  { name: 'Skin', color: '#F2C9B5', text: 'Acne, pigmentation, dull skin and scars, treated with medical-grade care.', tags: ['Peels', 'Microneedling', 'Skin boosters'] },
-  { name: 'Hair', color: '#DCD0E8', text: 'A trichoscopy scan finds why hair is thinning, then we treat the cause.', tags: ['PRP', 'Mesotherapy', 'Medication'] },
-  { name: 'Laser', color: '#CFE8DC', text: 'Settings matched to your skin tone and hair type, for safe, steady results.', tags: ['Hair removal', 'Pigment laser', 'Resurfacing'] },
-  { name: 'Slimming', color: '#E8D5B5', text: 'Body sculpting planned after a health check and a clear, realistic goal.', tags: ['RF', 'HIFU', 'Body contouring'] },
-  { name: 'Anti-ageing', color: '#F0BFC4', text: 'Lines, volume loss and sagging, treated so you still look like you.', tags: ['Injectables', 'Threads', 'Tightening'] },
-  { name: 'Medical', color: '#C9DFEA', text: 'Eczema, psoriasis, fungal infections, warts and allergies, diagnosed and managed.', tags: ['Diagnosis', 'Prescription care', 'Follow-up'] },
-]
+  {
+    name: 'Skin Care',
+    color: '#F2C9B5',
+    text: 'Discover healthier, clearer skin with personalized treatments for acne, pigmentation, uneven tone and scars.',
+    tags: ['Chemical Peels', 'Microneedling', 'Skin Rejuvenation'],
+  },
+  {
+    name: 'Hair Care',
+    color: '#DCD0E8',
+    text: 'Comprehensive hair and scalp treatments designed to address hair fall, thinning and scalp concerns.',
+    tags: ['PRP Therapy', 'Hair Mesotherapy', 'Scalp Treatments'],
+  },
+  {
+    name: 'Laser Care',
+    color: '#CFE8DC',
+    text: 'Advanced laser solutions for smoother skin, unwanted hair reduction and pigmentation concerns.',
+    tags: ['Laser Hair Reduction', 'Pigmentation Laser', 'Laser Resurfacing'],
+  },
+  {
+    name: 'Body Contouring',
+    color: '#E8D5B5',
+    text: 'Personalized non-surgical body contouring treatments to support your aesthetic goals.',
+    tags: ['Radiofrequency', 'HIFU', 'Body Sculpting'],
+  },
+  {
+    name: 'Aesthetic Care',
+    color: '#F0BFC4',
+    text: 'Refresh your appearance with personalized treatments for fine lines, wrinkles and skin firmness.',
+    tags: ['Botox', 'Dermal Fillers', 'Skin Tightening'],
+  },
+  {
+    name: 'Clinical Dermatology',
+    color: '#C9DFEA',
+    text: 'Professional skin and scalp care for common dermatological conditions and concerns.',
+    tags: ['Acne Care', 'Eczema Care', 'Skin Allergy Management'],
+  },
+];
 
 export const steps = [
-  { week: 'Week 0', text: 'Consultation, skin scan and baseline photos.' },
-  { week: 'Week 4', text: 'First review. We adjust the plan if needed.' },
-  { week: 'Week 8', text: 'Mid-plan photos next to your baseline.' },
-  { week: 'Week 12', text: 'Results review and a maintenance routine.' },
-]
+  {
+    week: '01',
+    text: 'Book a consultation and discuss your skin, hair or aesthetic concerns.',
+  },
+  {
+    week: '02',
+    text: 'Receive a personalized assessment and treatment recommendation.',
+  },
+  {
+    week: '03',
+    text: 'Begin your treatment journey with professional guidance and regular reviews.',
+  },
+  {
+    week: '04',
+    text: 'Review your progress and receive a personalized aftercare routine.',
+  },
+];
 
 export const reasons = [
-  { title: 'Doctors lead every plan', text: 'You meet a dermatologist first. Treatments follow the diagnosis, not the other way round.' },
-  { title: 'Technology we can name', text: 'Approved HIFU, RF and laser systems, serviced on schedule, with settings chosen for your skin.' },
-  { title: 'Skin, hair and body in one place', text: 'One record, one team and one plan, so treatments never work against each other.' },
-  { title: 'Honest timelines', text: 'We tell you how many sessions to expect and what results are realistic before you start.' },
-  { title: 'Branches close to you', text: 'Three locations keep follow-up visits easy to fit in.' },
-]
+  {
+    title: 'Expert-Led Approach',
+    text: 'Every treatment journey begins with understanding your individual needs and concerns.',
+  },
+  {
+    title: 'Modern Technology',
+    text: 'Explore modern skin, hair and aesthetic treatment technologies.',
+  },
+  {
+    title: 'Personalized Treatments',
+    text: 'No two individuals are the same. Your treatment plan is designed around your goals.',
+  },
+  {
+    title: 'Transparent Care',
+    text: 'Understand your treatment options, expected timelines and aftercare before getting started.',
+  },
+  {
+    title: 'Complete Skin & Hair Care',
+    text: 'Explore a comprehensive range of dermatology and aesthetic services in one place.',
+  },
+];
 
 export const doctors = [
-  { name: 'Dr. Name Surname', role: 'MD Dermatology · Skin and laser' },
-  { name: 'Dr. Name Surname', role: 'MD Dermatology · Hair and trichology' },
-  { name: 'Dr. Name Surname', role: 'MD Dermatology · Aesthetic medicine' },
-  { name: 'Dr. Name Surname', role: 'Body contouring specialist' },
-]
+  {
+    name: 'Dr. Ananya Sharma',
+    role: 'MD Dermatology · Skin Specialist',
+  },
+  {
+    name: 'Dr. Rahul Mehta',
+    role: 'MD Dermatology · Hair & Scalp Specialist',
+  },
+  {
+    name: 'Dr. Priya Nair',
+    role: 'MD Dermatology · Aesthetic Specialist',
+  },
+  {
+    name: 'Dr. Arjun Kapoor',
+    role: 'Aesthetic & Body Contouring Specialist',
+  },
+];
 
 export const branches = [
-  { name: 'Branch one', detail: 'Street address, Area, City – 000000' },
-  { name: 'Branch two', detail: 'Street address, Area, City – 000000' },
-  { name: 'Branch three', detail: 'Street address, Area, City – 000000' },
-  { name: '+91 00000 00000', detail: 'hello@yourclinic.com · Mon to Sat, 9 am to 8 pm' },
-]
+  {
+    name: 'Adyar Clinic',
+    detail: 'No. 24, LB Road, Adyar, Chennai – 600020',
+  },
+  {
+    name: 'Anna Nagar Clinic',
+    detail: 'No. 18, 2nd Avenue, Anna Nagar, Chennai – 600040',
+  },
+  {
+    name: 'Velachery Clinic',
+    detail: 'No. 42, 100 Feet Road, Velachery, Chennai – 600042',
+  },
+  {
+    name: 'Contact Us',
+    detail: '+91 98765 43210 · hello@clearwell.example · Mon–Sat, 9 AM–8 PM',
+  },
+];
