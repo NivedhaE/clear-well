@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fff7f2;
+  --ink: #2a1a22;
+  --muted: #6b5560;
+  --plum: #2a1a22;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171016;
+    --ink: #fbede6;
+    --muted: #bba3ad;
+    --plum: #0e080d;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-plum: var(--plum);
+  --color-coral: #ff4b3e;
+  --color-cream: #fbede6;
+  --font-display: "Gloock", Georgia, serif;
+  --font-body: "Figtree", "Helvetica Neue", Arial, sans-serif;
+}
+
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 17px/1.6 var(--font-body);
+}
+:focus-visible { outline: 3px solid var(--color-coral); outline-offset: 3px; border-radius: 6px; }
+
+/* Dermatoscope lens (positions are updated through CSS variables) */
+.hero-lens { --x: 60%; --y: 55%; --r: 120px; }
+.lens-clip { clip-path: circle(var(--r) at var(--x) var(--y)); }
+.lens-ring {
+  position: absolute; left: var(--x); top: var(--y);
+  width: calc(var(--r) * 2); height: calc(var(--r) * 2);
+  margin: calc(var(--r) * -1) 0 0 calc(var(--r) * -1);
+  border: 2px solid var(--color-coral); border-radius: 50%;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.25); pointer-events: none;
+}
+.lens-ring::before, .lens-ring::after { content: ""; position: absolute; background: var(--color-coral); opacity: 0.8; }
+.lens-ring::before { left: 50%; top: -12px; width: 2px; height: 24px; }
+.lens-ring::after { top: 50%; left: -12px; height: 2px; width: 24px; }
+@media (max-width: 520px) { .hero-lens { --r: 90px; } }
